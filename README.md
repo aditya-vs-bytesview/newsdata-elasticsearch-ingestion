@@ -244,31 +244,6 @@ python scripts/setup_index.py
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## 📜 Version History
-
-### Version 1.0.0 (February 2024)
-
-**Initial Release Features:**
-- newsdata.io API integration for real-time news fetching
-- Elasticsearch serverless support with bulk indexing
-- Automatic sentiment analysis using TextBlob
-- Article deduplication to prevent duplicate indexing
-- Kibana dashboard templates for visualization
-- Support for multiple queries, categories, countries, and languages
-- Comprehensive error handling and logging system
-- Command-line utility scripts for setup and operation
-- Unit tests and documentation
-
-**Planned Future Enhancements:**
-- Support for additional news APIs
-- Real-time streaming pipeline
-- ML-based article categorization
-- Advanced deduplication using NLP techniques
-- Web interface for configuration
-- Docker containerization
-- CI/CD pipeline integration
-- Expanded test coverage
-
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
