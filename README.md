@@ -2,6 +2,9 @@
 
 A complete news monitoring and analytics system using newsdata.io API and serverless Elasticsearch with Kibana dashboards.
 
+![alt-name](./assets/output.png)
+![alt-name-2](./assets/output2.png)
+
 ## 🎯 Features
 
 - Fetch news articles from newsdata.io API
