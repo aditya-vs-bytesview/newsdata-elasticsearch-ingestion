@@ -1,0 +1,1 @@
+{"attributes":{"description":"News Analytics Dashboard with article timeline, sentiment analysis, and source distribution","kibanaSavedObjectMeta":{"searchSourceJSON":"{\"query\":{\"language\":\"kuery\",\"query\":\"\"},\"filter\":[]}"},"title":"News Analytics Dashboard","version":1},"id":"news-dashboard","references":[],"type":"dashboard","version":"8.11.0"}
